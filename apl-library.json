@@ -1,0 +1,20 @@
+{
+  "name": "pytrosna",
+  "package": "pytrosna",
+  "version": "1.0.0",
+  "title": "مكتبة pytrosna للغة APL",
+  "description": "مكتبة pytrosna للغة APL. كلمات عربية للغة APL تلف حزمة pytrosna.",
+  "entry": "pytrosna_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytrosna"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytrosna"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytrosna"
+}
